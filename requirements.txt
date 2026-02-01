@@ -1,0 +1,6 @@
+flask
+flask-restx
+wikipedia-api
+nltk
+pytest
+marshmallow
